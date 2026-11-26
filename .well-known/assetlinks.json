@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.sasuke_san.twa",
+    "sha256_cert_fingerprints": ["F6:F1:14:0B:C0:41:1C:B0:D5:74:25:AE:DB:AD:98:37:E6:49:7F:67:60:88:6E:7D:03:94:EC:CA:F7:4A:4A:EE"]
+  }
+}]
