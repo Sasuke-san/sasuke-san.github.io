@@ -3,9 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.sasuke_san.twa",
-    "sha256_cert_fingerprints": [
-      "F6:F1:14:0B:C0:41:1C:B0:D5:74:25:AE:DB:AD:98:37:E6:49:7F:67:60:88:6E:7D:03:94:EC:CA:F7:4A:4A:EE",
-      "A2:8B:19:78:0E:BB:CA:AF:82:A7:DE:6E:64:D4:BD:B0:37:F3:AC:21:2D:90:62:82:E5:36:98:D1:21:04:5F:57"
-    ]
+    "sha256_cert_fingerprints": ["35:58:07:A0:CB:74:2D:22:78:44:08:FF:F4:54:0B:5E:55:7F:63:60:E7:BE:B0:F7:E4:A8:2F:8A:42:AA:1E:27"]
   }
 }]
